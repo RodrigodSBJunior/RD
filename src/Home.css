@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap');
+
+.text-center{
+  background-color: rgb(0, 0, 0);
+  max-width: 185vh;
+  width: 100%;
+  margin: auto;
+  padding: 5%;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+.btncontrate{
+  width: 220px;
+  height: 70px;
+  border: 2px solid white;
+  font-size: 20px;
+  display: block;
+  margin: 30px auto 0 auto;
+  background-color: transparent;
+  color: white;
+  
+ 
+}
+
+.btncontrate:hover{
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+  background-color: #007BFF;
+  color: black;
+  border-color: white;
+}
+
+.hero-slider {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: all 0.7s ease;
+  background-position: center;
+  background-size: cover;
+}
+
+/* Seção de Pacotes */
+.areapacotes {
+  padding: 40px 0;
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #fff;
+  margin-bottom: 80px;
+  font-weight: 700;
+}
+
+.section-subtitle {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #bdc3c7;
+  margin-bottom: 50px;
+}
+
+.pacotes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 50px;
+  margin-top: 40px;
+  align-items: center;
+}
+
+.pacote-card {
+  background: white;
+  border-radius: 15px;
+  padding: 40px 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  border: 2px solid transparent;
+}
+
+.pacote-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.pacote-card.featured {
+  border-color: #007BFF;
+  transform: scale(1.15);
+  padding: 50px 40px;
+}
+
+.badge {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #007BFF;
+  color: white;
+  padding: 5px 20px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.pacote-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.pacote-header h3 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+
+
+
+
+
+
+.pacote-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px 0;
+}
+
+.pacote-features li {
+  padding: 10px 0;
+  color: #555;
+  font-size: 1rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.pacote-features li:last-child {
+  border-bottom: none;
+}
+
+.pacote-btn {
+  width: 100%;
+  padding: 15px;
+  background: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pacote-btn:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+.areacard{
+  margin: auto;
+  background-color: rgb(42, 40, 43);
+  width: 220vh;
+  display: flex;
+  flex-direction: row;
+  gap: 60px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.cards{
+  margin-top: 50px;
+  padding: 20px;
+  border: 3px solid rgb(0, 0, 0);
+  background-color: tomato;
+  width: 300px;
+  height: auto;
+  text-align: center;
+  border-radius: 20px;
+}
+
+.cards img{
+  margin-top: 20px;
+  background-color: blue;
+  width: 260px;
+  height: 150px;
+}
+
+.cards:hover{
+  transform: scale(1.05);
+  transition:  0.3s;
+}
+
+.areadiferenciais{
+  margin: auto;
+    background-color: rgb(0, 0, 0)4);
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.icone{
+  background-color: #007BFF;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin: auto;
+  flex-shrink: 0;
+}
+
+.diferencias{
+  background-color: #f8f9fa;
+  width: 700px;
+  height: auto;
+  margin:100px 0;
+  display: flex;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  align-items: center;
+  gap: 20px;
+}
+
+.texto-diferencial h3 {
+  color: #333;
+  margin: 0 0 10px 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.texto-diferencial p {
+  color: #666;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.diferencias:hover{
+  transform: scale(1.03);
+  transition: 0.3s;
+}
+
+
